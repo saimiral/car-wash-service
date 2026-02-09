@@ -1,0 +1,41 @@
+### REGISTER USER
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "Saimir",
+  "password": "1234"
+}
+
+### POST SERVICE(admin)
+POST http://localhost:8080/api/services
+Authorization: Basic admin admin123
+Content-Type: application/json
+
+{
+  "name": "Ceramic coating",
+  "price": 1000
+}
+
+### POST APPOINTMENT
+POST http://localhost:8080/api/appointments
+Authorization: Basic Saimir 1234
+Content-Type: application/json
+
+{
+  "serviceId": 1,
+  "date": "2026-02-10",
+  "time": "12:00"
+}
+
+### GET SERVICES
+GET http://localhost:8080/api/services
+Authorization: Basic U2FpbWlyOjEyMzQ=
+
+### GET MY APPOINTMENTS
+GET http://localhost:8080/api/appointments/my
+Authorization: Basic Saimir 1234
+
+### GET ALL APPOINTMENTS(admin)
+GET http://localhost:8080/api/appointments/all
+Authorization: Basic admin admin123

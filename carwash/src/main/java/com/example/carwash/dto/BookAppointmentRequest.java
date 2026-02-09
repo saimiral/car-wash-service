@@ -1,0 +1,17 @@
+package com.example.carwash.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDate;
+import java.time.LocalTime;
+
+@Getter
+@Setter
+public class BookAppointmentRequest {
+
+    private Long userId;
+    private Long serviceId;
+    private LocalDate date;
+    private LocalTime time;
+}
