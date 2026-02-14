@@ -34,7 +34,7 @@ Authorization: Basic U2FpbWlyOjEyMzQ=
 
 ### GET MY APPOINTMENTS
 GET http://localhost:8080/api/appointments/my
-Authorization: Basic Saimir 1234
+Authorization: Basic admin admin123
 
 ### GET ALL APPOINTMENTS(admin)
 GET http://localhost:8080/api/appointments/all

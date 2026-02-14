@@ -28,9 +28,10 @@ public class AuthenticationService {
         User user = userRepository.findByUsername(reg.getUsername())
                 .orElseThrow(() -> new RuntimeException("User not found"));
 
-        if (!user.getPassword().equals(reg.getPassword())) {
+        if(!passwordEncoder.matches(reg.getPassword(), user.getPassword())){
             throw new RuntimeException("Wrong password");
         }
+
         return user;
     }
 }
